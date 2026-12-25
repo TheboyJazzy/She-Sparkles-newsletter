@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>She Sparkles Community Newsletter — December 2026</title>
+<meta name="description" content="The December 2026 She Sparkles Community newsletter: The Harvest of Our Becoming. Twelve pages of reflection, member voices, conference highlights and prayer.">
+<meta name="theme-color" content="#641F32">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="She Sparkles">
+<!-- Link preview (WhatsApp, Facebook, LinkedIn, X, Slack).
+     WhatsApp and most crawlers resolve these relative paths against the page URL.
+     For the most reliable result, once the site is live replace the two relative
+     paths below with your full address, e.g.
+       https://shesparkles-newsletter.netlify.app/og-cover.jpg
+     and uncomment the og:url line with your address. Nothing else needs changing. -->
+<meta property="og:site_name" content="She Sparkles Community">
+<meta property="og:type" content="website">
+<meta property="og:title" content="She Sparkles Community Newsletter — December 2026">
+<meta property="og:description" content="The Harvest of Our Becoming. Rooted in His Love. Growing in His Purpose. Radiating His glory.">
+<meta property="og:image" content="og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="She Sparkles Community Newsletter, December 2026 — The Harvest of Our Becoming, beside a Christmas wreath.">
+<!-- <meta property="og:url" content="https://YOUR-SITE.netlify.app/"> -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="She Sparkles Community Newsletter — December 2026">
+<meta name="twitter:description" content="The Harvest of Our Becoming. Rooted in His Love. Growing in His Purpose. Radiating His glory.">
+<meta name="twitter:image" content="og-cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Cormorant+SC:wght@600;700&family=DM+Sans:wght@400;500;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+
+<style>
+/* Layout: a horizontal deck of 12 print-faithful pages, each scrolling vertically.
+   Single committed palette — the newsletter's own cream/burgundy world, no dark variant. */
+:root{
+  --paper:#F8F3EA;        /* dominant ground, ~60% of every page */
+  --paper-cover:#F3ECEF;  /* cover blush */
+  --paper-warm:#FCF7F3;   /* prayer feature ground */
+  --panel:#EFE7DA;        /* quiet fill for quote cards */
+  --plum:#641F32;         /* structural: headings, rules, blocks, ~30% */
+  --plum-deep:#5A1A2E;
+  --gold:#B89A62;         /* accent only, ~10% */
+  --ink:#38312D;
+  --ink-soft:#6B6059;
+  --rule:#DCCCB7;
+
+  --f-display:"Cormorant Garamond","Cormorant SC",Georgia,"Times New Roman",serif;
+  --f-caps:"Cormorant SC","Cormorant Garamond",Georgia,serif;
+  --f-body:"Libre Baskerville",Georgia,"Times New Roman",serif;
+  --f-ui:"DM Sans","Helvetica Neue",Arial,sans-serif;
+
+  --gut:max(18px,env(safe-area-inset-left,0px));
+  --gut-r:max(18px,env(safe-area-inset-right,0px));
+  --sheet:40rem;
+  color-scheme:light;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);
+  -webkit-font-smoothing:antialiased;overscroll-behavior:none}
+img{max-width:100%;display:block}
+
+.app{height:100%;display:flex;flex-direction:column;background:var(--paper)}
+
+/* ---------- top bar ---------- */
+.topbar{flex:0 0 auto;display:flex;align-items:center;gap:.75rem;
+  padding-block:.6rem;padding-left:var(--gut);padding-right:var(--gut-r);
+  background:var(--plum);color:#F6ECEF;position:relative;z-index:6}
+.brand{font-family:var(--f-caps);font-weight:700;font-size:.95rem;letter-spacing:.09em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand span{color:var(--gold)}
+.topbar .spacer{flex:1}
+.counter{font-family:var(--f-ui);font-size:.72rem;letter-spacing:.14em;color:#DCC2CC;
+  font-variant-numeric:tabular-nums;white-space:nowrap}
+.progress{position:absolute;left:0;bottom:0;height:2px;background:var(--gold);
+  transition:width .28s ease;will-change:width}
+
+/* ---------- deck ---------- */
+.deck{flex:1 1 auto;min-height:0;display:flex;overflow-x:auto;overflow-y:hidden;
+  scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+  scrollbar-width:none;overscroll-behavior-x:contain}
+.deck::-webkit-scrollbar{display:none}
+
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;
+  overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;
+  background:var(--paper);overscroll-behavior-y:contain}
+.slide.cover{background:var(--paper-cover)}
+.slide.warm{background:var(--paper-warm)}
+
+.sheet{max-width:var(--sheet);margin:0 auto;
+  padding-left:var(--gut);padding-right:var(--gut-r);
+  padding-block:1.5rem 3.25rem}
+
+/* ---------- page furniture ---------- */
+.runhead{display:flex;align-items:baseline;gap:1rem;
+  border-bottom:1px solid var(--rule);padding-bottom:.5rem;margin-bottom:1.6rem}
+.runhead b{font-family:var(--f-caps);font-weight:600;font-size:.7rem;letter-spacing:.1em;
+  color:var(--plum);flex:1;min-width:0}
+.runhead i{font-family:var(--f-display);font-style:italic;font-size:.74rem;color:var(--ink-soft);
+  white-space:nowrap}
+
+h1.pt{font-family:var(--f-display);font-weight:600;color:var(--plum);
+  font-size:clamp(1.95rem,7.6vw,2.7rem);line-height:1.1;margin:0;text-wrap:balance;
+  letter-spacing:-.005em}
+h1.caps{font-family:var(--f-caps);font-weight:700;letter-spacing:.015em;
+  font-size:clamp(1.8rem,7vw,2.5rem)}
+.deck-sub{font-family:var(--f-display);font-style:italic;color:var(--plum);
+  font-size:clamp(1.05rem,4.4vw,1.3rem);line-height:1.35;margin:.45rem 0 0}
+.eyebrow{font-family:var(--f-ui);font-size:.66rem;letter-spacing:.24em;color:var(--gold);
+  text-transform:uppercase;margin:0 0 .7rem;font-weight:500}
+
+p{font-size:.98rem;line-height:1.75;margin:0 0 1.05rem;max-width:36em}
+.lede{font-family:var(--f-display);font-style:italic;font-size:1.1rem;line-height:1.55;
+  color:var(--ink);margin-top:1rem}
+.soft{color:var(--ink-soft)}
+.plum{color:var(--plum)}
+.ital{font-family:var(--f-display);font-style:italic;font-size:1.06rem;line-height:1.6}
+
+h2.sec{font-family:var(--f-display);font-style:italic;font-weight:600;color:var(--plum);
+  font-size:1.22rem;line-height:1.3;margin:1.9rem 0 .7rem}
+
+figure{margin:1.4rem 0}
+figure img{width:100%;height:auto;border-radius:2px}
+figcaption{font-family:var(--f-display);font-style:italic;font-size:.9rem;
+  color:var(--ink-soft);margin-top:.55rem}
+
+.rule-dia{display:flex;align-items:center;gap:.8rem;margin:1.5rem 0;color:var(--gold)}
+.rule-dia::before,.rule-dia::after{content:"";flex:1;height:1px;background:var(--rule)}
+.rule-dia s{text-decoration:none;font-size:.6rem;transform:rotate(45deg);display:block;
+  width:7px;height:7px;background:var(--gold)}
+
+.circle-foot{margin-top:2.4rem;padding-top:1.1rem;border-top:1px solid var(--rule);
+  text-align:center;font-family:var(--f-caps);font-weight:600;font-size:.7rem;
+  letter-spacing:.2em;color:var(--plum)}
+
+.botanical{margin:1.8rem auto 0;display:block;max-width:300px;opacity:.95}
+.botanical.wide{max-width:min(100%,420px)}
+
+/* ---------- cover ---------- */
+.cover-top{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;
+  padding-top:.5rem}
+.cover-date{font-family:var(--f-display);font-style:italic;font-size:.82rem;color:var(--ink-soft);
+  border-bottom:1px solid var(--rule);padding-bottom:.4rem;flex:1}
+.cover-logo{width:74px;flex:0 0 auto}
+.cover-title{font-family:var(--f-caps);font-weight:700;color:var(--plum);
+  font-size:clamp(2.5rem,13vw,4rem);line-height:1.02;margin:2.2rem 0 0;letter-spacing:.005em}
+.cover-kicker{display:flex;align-items:center;gap:.7rem;margin-top:.9rem}
+.cover-kicker::before{content:"";flex:1;height:1px;background:var(--plum);opacity:.45}
+.cover-kicker span{font-family:var(--f-ui);font-size:.63rem;letter-spacing:.3em;color:var(--plum);
+  font-weight:500}
+.cover-theme{font-family:var(--f-display);font-style:italic;font-weight:600;color:var(--plum);
+  font-size:clamp(1.3rem,5.6vw,1.75rem);margin:1.6rem 0 0;line-height:1.25;text-wrap:balance}
+.cover-strap{font-size:.86rem;line-height:1.6;margin:.6rem 0 0;color:var(--ink)}
+
+.wreath{position:relative;margin:1.6rem auto 0;width:min(100%,360px);aspect-ratio:1/1;
+  display:grid;place-items:center}
+.wreath img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.wreath blockquote{position:relative;margin:0;width:55%;text-align:center;
+  font-family:var(--f-display);font-style:italic;color:var(--plum);
+  font-size:clamp(.72rem,2.8vw,.9rem);line-height:1.4}
+.wreath cite{display:block;font-family:var(--f-ui);font-style:normal;font-size:.56rem;
+  letter-spacing:.17em;color:var(--gold);margin-top:.7rem}
+
+/* ---------- people / quotes ---------- */
+.person{display:grid;grid-template-columns:1fr;gap:.9rem;margin:1.9rem 0;
+  padding-bottom:1.6rem;border-bottom:1px solid var(--rule)}
+.person:last-of-type{border-bottom:0}
+.person img{width:132px;height:132px;object-fit:cover;border-radius:2px;
+  border:1px solid var(--rule)}
+.person h3{font-family:var(--f-display);font-weight:600;color:var(--plum);
+  font-size:1.3rem;margin:0 0 .45rem}
+.person p{font-family:var(--f-display);font-style:italic;font-size:1.04rem;line-height:1.6;margin:0}
+
+.qcard{margin:1.7rem 0;background:var(--panel);padding:1.3rem;border-left:3px solid var(--gold)}
+.qcard.dark{background:var(--plum);border-left-color:var(--gold)}
+.qcard blockquote{margin:0;font-family:var(--f-display);font-style:italic;
+  font-size:1.12rem;line-height:1.55;color:var(--plum)}
+.qcard.dark blockquote{color:#F7EFE6}
+.qcard cite{display:block;font-family:var(--f-caps);font-style:normal;font-weight:600;
+  font-size:.82rem;letter-spacing:.11em;color:var(--gold);margin-top:.9rem}
+.qportrait{width:150px;height:172px;object-fit:cover;margin-bottom:1rem;border-radius:2px}
+
+/* ---------- scripture ---------- */
+.scripture{font-family:var(--f-display);font-style:italic;color:var(--plum);
+  font-size:1.08rem;line-height:1.55;margin:1rem 0 .3rem;max-width:32em}
+.scripture-ref{font-family:var(--f-display);font-style:italic;font-size:.86rem;
+  color:var(--ink-soft);margin:0 0 1.4rem}
+
+.pullbox{background:var(--plum);color:#F7EFE6;padding:1.7rem 1.4rem;margin:1.9rem 0;
+  text-align:center;font-family:var(--f-display);font-style:italic;
+  font-size:1.18rem;line-height:1.5}
+
+/* ---------- grids ---------- */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:.55rem;margin:1.4rem 0}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px}
+.gal.trio{grid-template-columns:repeat(3,1fr)}
+.gal.trio img{aspect-ratio:3/4}
+
+.praylist{list-style:none;padding:0;margin:.9rem 0 0}
+.praylist li{position:relative;padding-left:1.15rem;font-size:.95rem;line-height:1.55;
+  margin-bottom:.68rem}
+.praylist li::before{content:"";position:absolute;left:0;top:.6em;width:5px;height:5px;
+  background:var(--gold);transform:rotate(45deg)}
+
+/* ---------- reflection ---------- */
+.reflect{margin:1.6rem 0}
+.reflect h3{font-family:var(--f-display);font-style:italic;font-weight:600;color:var(--plum);
+  font-size:1.18rem;margin:0 0 .6rem;line-height:1.3}
+.reflect textarea{width:100%;min-height:5.2rem;border:0;border-bottom:1px solid var(--rule);
+  background:repeating-linear-gradient(transparent,transparent 1.69rem,var(--rule) 1.69rem,var(--rule) calc(1.69rem + 1px));
+  line-height:1.7rem;font-family:var(--f-body);font-size:.93rem;color:var(--ink);
+  resize:vertical;padding:0;outline-offset:3px}
+.reflect textarea:focus{outline:2px solid var(--gold)}
+.saved{font-family:var(--f-ui);font-size:.66rem;letter-spacing:.12em;color:var(--ink-soft);
+  text-transform:uppercase;margin-top:1.4rem}
+
+/* ---------- contact ---------- */
+.contact{text-align:center;padding-top:.5rem;
+  min-height:100%;display:flex;flex-direction:column}
+.contact .logo{width:92px;margin:1.2rem auto 0}
+.contact h1{font-family:var(--f-display);font-style:italic;font-weight:600;color:var(--plum);
+  font-size:clamp(2.2rem,10vw,3rem);margin:1.1rem 0 0;line-height:1.1}
+.cblock{margin:2rem 0}
+.clabel{font-family:var(--f-ui);font-size:.66rem;letter-spacing:.26em;color:var(--gold);
+  text-transform:uppercase;margin-bottom:.5rem}
+.cvalue{font-family:var(--f-display);font-size:1.22rem;color:var(--plum);
+  text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--rule)}
+a.cvalue:hover{text-decoration-color:var(--gold)}
+.wa{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  margin-top:.8rem;min-height:46px;padding:.55rem 1.5rem;
+  font-family:var(--f-ui);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  font-weight:500;background:var(--plum);color:#F7EFE6;border:0;border-radius:2px;
+  text-decoration:none;cursor:pointer;transition:background .18s ease}
+.wa:hover,.wa:focus-visible{background:var(--plum-deep)}
+.wa svg{width:17px;height:17px;flex:0 0 auto;fill:currentColor}
+.stay{font-family:var(--f-ui);font-size:.68rem;letter-spacing:.26em;color:var(--plum);
+  text-transform:uppercase;margin-top:auto;padding-top:1.2rem;
+  border-top:1px solid var(--rule);align-self:center}
+
+/* ---------- bottom bar ---------- */
+.bottombar{flex:0 0 auto;display:flex;align-items:center;gap:.5rem;
+  padding-block:.55rem;padding-left:var(--gut);padding-right:var(--gut-r);
+  background:var(--paper);border-top:1px solid var(--rule);position:relative;z-index:6}
+.nav{font-family:var(--f-ui);font-size:1.25rem;line-height:1;background:none;
+  border:1px solid var(--rule);color:var(--plum);width:44px;height:44px;
+  border-radius:50%;cursor:pointer;display:grid;place-items:center;flex:0 0 auto;
+  -webkit-tap-highlight-color:transparent}
+.nav:disabled{opacity:.3;cursor:default}
+.nav:not(:disabled):hover{border-color:var(--gold);background:var(--panel)}
+.pagelabel{flex:1;min-width:0;text-align:center;font-family:var(--f-display);
+  font-style:italic;font-size:.88rem;color:var(--plum);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chip{font-family:var(--f-ui);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;
+  background:none;border:1px solid var(--rule);color:var(--ink-soft);
+  padding:.4rem .7rem;min-height:44px;display:inline-flex;align-items:center;
+  border-radius:2px;cursor:pointer;flex:0 0 auto;-webkit-tap-highlight-color:transparent}
+.chip:hover{border-color:var(--gold);color:var(--plum)}
+
+/* ---------- sheets / overlays ---------- */
+.ovl{position:fixed;inset:0;background:rgba(40,28,33,.72);z-index:40;
+  display:flex;flex-direction:column;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.ovl-bar{flex:0 0 auto;display:flex;align-items:center;gap:.75rem;
+  padding-block:.6rem;padding-left:var(--gut);padding-right:var(--gut-r);
+  background:var(--plum);color:#F6ECEF}
+.ovl-bar h2{font-family:var(--f-caps);font-weight:600;font-size:.82rem;letter-spacing:.1em;
+  margin:0;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ovl-x{background:none;border:1px solid rgba(246,236,239,.4);color:#F6ECEF;
+  font-family:var(--f-ui);font-size:.68rem;letter-spacing:.1em;padding:.4rem .7rem;
+  border-radius:2px;cursor:pointer}
+.ovl-body{flex:1;min-height:0;overflow:auto;-webkit-overflow-scrolling:touch;
+  background:#2A1C21;padding:0}
+.ovl-body img{width:100%;height:auto;margin:0 auto;display:block}
+.ovl-body.zoomed{overflow:auto}
+.ovl-body.zoomed img{width:260%;max-width:none}
+.ovl-hint{font-family:var(--f-ui);font-size:.66rem;letter-spacing:.1em;color:#C9B2BA;
+  text-align:center;padding:.7rem 1rem;background:#2A1C21}
+
+.toc{background:var(--paper);padding-left:var(--gut);padding-right:var(--gut-r);
+  padding-block:1rem 2rem;overflow:auto;flex:1;min-height:0}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-bottom:1px solid var(--rule)}
+.toc button{width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.85rem .2rem;display:flex;gap:.9rem;align-items:baseline;font:inherit}
+.toc button::before{content:counter(t,decimal-leading-zero);font-family:var(--f-ui);
+  font-size:.68rem;letter-spacing:.1em;color:var(--gold);flex:0 0 auto}
+.toc b{font-family:var(--f-display);font-weight:600;font-size:1.05rem;color:var(--plum);
+  flex:1;min-width:0}
+.toc button[aria-current="true"] b{color:var(--gold)}
+.toc button:hover{background:var(--panel)}
+
+.loading{display:grid;place-items:center;height:100%;font-family:var(--f-display);
+  font-style:italic;color:var(--plum);font-size:1.05rem}
+
+/* ---------- phones ---------- */
+@media (max-width:400px){
+  /* the counter and Contents already say where you are — drop the label so the
+     controls keep full-size thumb targets on a narrow bar */
+  .pagelabel{display:none}
+  .bottombar{gap:.45rem;justify-content:space-between}
+}
+@media (max-width:360px){
+  :root{--gut:max(14px,env(safe-area-inset-left,0px));
+        --gut-r:max(14px,env(safe-area-inset-right,0px))}
+  p{font-size:.94rem;line-height:1.7}
+  .brand{font-size:.84rem}
+  .sheet{padding-block:1.15rem 2.6rem}
+  .cblock{margin:1.5rem 0}
+  .person img{width:116px;height:116px}
+}
+/* phone held sideways — the bars were eating most of the screen */
+@media (max-height:520px) and (orientation:landscape){
+  .topbar{padding-block:.3rem}
+  .bottombar{padding-block:.25rem}
+  .nav{width:38px;height:38px;font-size:1.1rem}
+  .chip{min-height:38px}
+  .sheet{padding-block:1rem 2rem}
+  .wreath{width:min(100%,250px)}
+}
+
+/* ---------- wider screens ---------- */
+@media (min-width:640px){
+  .sheet{padding-block:2.2rem 3.5rem}
+  .person{grid-template-columns:150px 1fr;gap:1.4rem;align-items:start}
+  .person.flip{grid-template-columns:1fr 150px}
+  .person.flip .ptext{order:1}
+  .person.flip img{order:2}
+  .person img{width:150px;height:150px}
+  .qcard{display:grid;grid-template-columns:150px 1fr;gap:1.3rem;align-items:center}
+  .qcard.flip{grid-template-columns:1fr 150px}
+  .qcard.flip .qtext{order:1}
+  .qcard.flip .qportrait{order:2}
+  .qportrait{margin-bottom:0;width:150px;height:170px;object-fit:cover}
+  .gal img{aspect-ratio:4/5}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  .deck{scroll-behavior:auto}
+}
+</style>
+<style>
+/* Standalone build: the browser chrome is ours to handle, so the bars carry
+   the device's safe-area insets themselves and the app fills the live viewport. */
+html{height:100%}
+body{height:100%;height:100dvh;overflow:hidden}
+.topbar{padding-top:calc(.6rem + env(safe-area-inset-top,0px))}
+.bottombar{padding-bottom:calc(.55rem + env(safe-area-inset-bottom,0px))}
+@media (max-height:520px) and (orientation:landscape){
+  .topbar{padding-top:calc(.3rem + env(safe-area-inset-top,0px))}
+  .bottombar{padding-bottom:calc(.25rem + env(safe-area-inset-bottom,0px))}
+}
+</style>
+</head>
+<body>
+<div id="root"><div class="loading">Opening the newsletter…</div></div>
+
+<script src="vendor/react.production.min.js"></script>
+<script src="vendor/react-dom.production.min.js"></script>
+<script src="vendor/htm.umd.js"></script>
+<script>
+(function(){
+"use strict";
+var h = React.createElement;
+var html = htm.bind(h);
+var useState = React.useState, useEffect = React.useEffect,
+    useRef = React.useRef, useCallback = React.useCallback, useMemo = React.useMemo;
+
+var IMG = function(n){ return "img/" + n + ".webp"; };
+var PAGEIMG = function(i){ return "pages/page-" + String(i+1).padStart(2,"0") + ".webp"; };
+
+/* ---- shared furniture ---- */
+function RunHead(){
+  return html`<div className="runhead"><b>She Sparkles Community | Newsletter</b><i>December, 2026</i></div>`;
+}
+function CircleFoot(){
+  return html`<div className="circle-foot">She Sparkles • Community Circle</div>`;
+}
+function Bot(p){
+  return html`<img className=${"botanical " + (p.wide ? "wide" : "")} src=${IMG(p.n)} alt="" aria-hidden="true" loading="lazy" decoding="async" />`;
+}
+function Photo(p){
+  return html`<figure><img src=${IMG(p.n)} alt=${p.alt} loading="lazy" decoding="async" />
+    ${p.cap ? html`<figcaption>${p.cap}</figcaption>` : null}</figure>`;
+}
+
+/* ---- the twelve pages ---- */
+
+function P1(){
+  return html`<div className="sheet">
+    <div className="cover-top">
+      <div className="cover-date">December, 2026</div>
+      <img className="cover-logo" src=${IMG("logo")} alt="She Sparkles" decoding="async" />
+    </div>
+    <h1 className="cover-title">She Sparkles<br />Community</h1>
+    <div className="cover-kicker"><span>Newsletter</span></div>
+    <p className="cover-theme">The Harvest of Our Becoming</p>
+    <p className="cover-strap">Rooted in His Love. Growing in His Purpose. Radiating His glory.</p>
+    <div className="wreath">
+      <img src=${IMG("wreath")} alt="" aria-hidden="true" decoding="async" />
+      <blockquote>“The wilderness and the parched land will be glad; the desert will rejoice and blossom like the crocus”.
+        <cite>— Isaiah 35:1</cite></blockquote>
+    </div>
+  </div>`;
+}
+
+function P2(){
+  return html`<div className="sheet">
+    <${RunHead}/>
+    <h1 className="pt">Loved Beyond Measure:</h1>
+    <p className="deck-sub">The Gift of His Presence</p>
+    <${Photo} n="tanya" alt="Ps Tanya" />
+    <p className="ital plum">Dear She Sparkles Woman,</p>
+    <p className="ital">As we come to the close of another year, December invites us to pause and remember the greatest expression of God’s love: Jesus Christ.</p>
+    <p className="ital">Christmas is the story of God’s love made visible. He did not simply send us a message of love; He gave us His Son. “For God so loved the world that He gave His only begotten Son…” (John 3:16). Our Lord Jesus is the beautiful demonstration of a love beyond measure.</p>
+    <p>In a world that often measures Christmas by what we buy, prepare and give, the heart of this season calls us back to what God has already given. Through Jesus, God came close. He entered our world and became part of our story. He is Emmanuel, God with us! His presence meets us in ordinary moments, carries us through uncertain seasons and reminds us that we never walk alone.</p>
+    <p>As we reflect on 2026, we each have reasons to be grateful. Some prayers were answered, some lessons were hard-won, and some journeys required courage we never knew we had. Yet through it all, the Lord has helped us. His grace has sustained us and His faithfulness has carried us.</p>
+    <p>My prayer is that this Christmas draws us closer to Jesus and renews our appreciation of His love. May we celebrate how far we have come, embrace the women we are becoming and look ahead with faith and expectation. May His love overflow from our hearts into our homes, relationships and communities.</p>
+    <p>The wonder of Christmas is not merely that a child was born in Bethlehem; it is that God came to dwell among us. His presence is the gift, His love is the story, and His faithfulness is our testimony.</p>
+    <p className="ital plum">She Sparkles Woman, never forget: You are loved beyond measure, held by His grace and never forgotten by God.</p>
+    <p className="ital" style=${{marginBottom:'.2rem'}}>With love,</p>
+    <p className="deck-sub" style=${{marginTop:'0'}}>Ps Tanya</p>
+    <${Bot} n="holly-sprig" />
+  </div>`;
+}
+
+function P3(){
+  return html`<div className="sheet">
+    <${RunHead}/>
+    <h1 className="pt">A Year of Lessons,<br />Faith and Resilience</h1>
+    <p style=${{marginTop:'1.1rem'}}>2026 has been a year of different seasons, lessons and experiences. From breakthroughs and new beginnings to challenges that stretched our faith and strength, each journey has shaped us in its own way. As we reflect, we celebrate the grace that sustained us, the lessons that grew us and the women we are continually becoming.</p>
+
+    <div className="person">
+      <img src=${IMG("maureen")} alt="Maureen Khembo" loading="lazy" decoding="async" />
+      <div className="ptext"><h3>Maureen Khembo</h3>
+      <p>“2026 has been a year of quiet preparation, bold faith, and stepping out of my comfort zone, completing key business and innovation trainings while laying the foundations and preparing to launch Connecting Hands of Care (CHOC). Through every stretch, I’ve learned to move with serene confidence, embrace the grace to bloom in my own season, and trust that God’s light is what truly makes us sparkle”.</p></div>
+    </div>
+
+    <div className="person flip">
+      <img src=${IMG("sikhululiwe")} alt="Sikhululiwe Ngwenya" loading="lazy" decoding="async" />
+      <div className="ptext"><h3>Sikhululiwe Ngwenya</h3>
+      <p>“2026 has had its challenges, but through it all, God has remained faithful. I am grateful that He has never forgotten me or my family. As I look ahead to 2027, I do so with renewed hope, faith and expectation, trusting God for brighter and better days ahead”.</p></div>
+    </div>
+
+    <div className="person">
+      <img src=${IMG("towera")} alt="Towera Neba" loading="lazy" decoding="async" />
+      <div className="ptext"><h3>Towera Neba</h3>
+      <p>“2026 has been a year in which my faith and strength have been tested in every aspect of my life. Through it all, I have discovered a resilience within me and a deeper sense of perseverance. I did not break, because I continue to believe that I can do all things through Christ who strengthens me”.</p></div>
+    </div>
+
+    <${Bot} n="berry-branch" />
+    <${CircleFoot}/>
+  </div>`;
+}
+
+function P4(){
+  return html`<div className="sheet">
+    <${RunHead}/>
+    <p className="eyebrow">A Christmas Story</p>
+    <h1 className="pt caps">Love Came Down</h1>
+    <p className="deck-sub">The love we received is the love we are called to extend.</p>
+    <p className="scripture" style=${{marginTop:'.7rem'}}>“And of some have compassion, making a difference.”</p>
+    <p className="scripture-ref">Jude 1:22 (KJV)</p>
+    <${Photo} n="bible-candles" alt="An open Bible beside lit candles and Christmas greenery" />
+    <p><strong className="plum">Christmas</strong> tells the greatest story of love ever given. Love came down in the person of Jesus Christ. God, in His great mercy, reached out to humanity, offering us a love we could never earn and a gift we could never repay. Through Jesus, we encountered a love that rescues, restores, forgives and gives us a new beginning.</p>
+    <p>But the beauty of this love does not end with what we have received; it continues through what we give.</p>
+    <p>Jude 1:22 reminds us to have compassion. It is a call to look beyond ourselves and recognise those who need the love, mercy and grace of God. There are people around us who are hurting, struggling, doubting or quietly losing their way.</p>
+    <p>Sometimes, what makes the difference is a compassionate heart, a gentle word, an encouraging hand or simply choosing not to give up on someone.</p>
+    <p>As we celebrate Christmas, let us remember that we are recipients of God’s extraordinary love, but we are also called to be expressions of that love. May our homes, friendships, communities and everyday encounters become places where others experience the compassion of Christ.</p>
+    <p>This Christmas, ask yourself: Where can I make room for the love of Jesus to flow through me? Whose life can I touch with compassion?</p>
+    <p className="ital plum">Love came down for us. May we never become so consumed by celebrating this love that we forget to share it.</p>
+    <${Bot} n="garland-pine" wide=${true} />
+  </div>`;
+}
+
+function P5(){
+  return html`<div className="sheet">
+    <${RunHead}/>
+    <h1 className="pt">Meet the Voices of<br />She Sparkles</h1>
+    <p className="lede">Our community is made up of remarkable women, each bringing her own story, perspective and spark. Every woman’s journey carries a story. Together, these voices reflect the beauty, growth and impact of the She Sparkles sisterhood.</p>
+
+    <div className="qcard">
+      <img className="qportrait" src=${IMG("chikondi")} alt="Chikondi Banda" loading="lazy" decoding="async" />
+      <div className="qtext"><blockquote>“One of the greatest gifts of She Sparkles is the space it creates for women to grow, feel encouraged and strengthened in their walk with God while connecting, laughing, and making beautiful memories together”.</blockquote>
+      <cite>Chikondi Banda</cite></div>
+    </div>
+
+    <div className="qcard dark flip">
+      <img className="qportrait" src=${IMG("mphatso")} alt="Mphatso Ning’ang’a" loading="lazy" decoding="async" />
+      <div className="qtext"><blockquote>“What I love most about She Sparkles is the passion, commitment and dedication of the women who continue to serve and pursue God’s vision and purpose for the ministry”.</blockquote>
+      <cite>Mphatso Ning’ang’a</cite></div>
+    </div>
+
+    <p className="ital" style=${{textAlign:'center', marginTop:'1.8rem'}}>She Sparkles remains a community that continues to introduce women to incredible connections, fresh perspectives from the Word of God, and new ways of thinking. A truly enriching journey, filled with growth, sisterhood and gratitude.</p>
+    <${Bot} n="garland-holly" wide=${true} />
+    <${CircleFoot}/>
+  </div>`;
+}
+
+function P6(){
+  return html`<div className="sheet">
+    <${RunHead}/>
+    <h1 className="pt">The Voices continue…</h1>
+
+    <div className="qcard" style=${{marginTop:'1.8rem'}}>
+      <img className="qportrait" src=${IMG("getrude")} alt="Getrude Mubvinzi" loading="lazy" decoding="async" />
+      <div className="qtext"><blockquote>“The sisterhood, love and encouragement we share make She Sparkles a beautiful space where women are empowered to grow in faith, discover their God-given purpose and shine for His glory”.</blockquote>
+      <cite>Getrude Mubvinzi</cite></div>
+    </div>
+
+    <div className="qcard dark flip">
+      <img className="qportrait" src=${IMG("yankho")} alt="Yankho Nyamathanga" loading="lazy" decoding="async" />
+      <div className="qtext"><blockquote>“I love that She Sparkles isn’t just a gathering, but a vibrant platform that equips women to grow, unified in both faith and the Word”.</blockquote>
+      <cite>Yankho Nyamathanga</cite></div>
+    </div>
+
+    <${Bot} n="sprig-pine" />
+    <${CircleFoot}/>
+  </div>`;
+}
+
+function P7(){
+  return html`<div className="sheet">
+    <${RunHead}/>
+    <h1 className="pt">A Moment Worth Remembering…</h1>
+    <p className="deck-sub">The Radiant Faith-Joyful Future Conference, Lilongwe, Malawi, 22 September 2026</p>
+    <div className="gal trio">
+      <img src=${IMG("conf1")} alt="Guests seated at the conference" loading="lazy" decoding="async" />
+      <img src=${IMG("conf2")} alt="Speakers on stage" loading="lazy" decoding="async" />
+      <img src=${IMG("conf3")} alt="Refreshments and fellowship" loading="lazy" decoding="async" />
+    </div>
+    <h2 className="sec">What a beautiful day it was!</h2>
+    <p>The September She Sparkles Conference brought women together for a refreshing time of worship, learning, laughter and sisterhood. Under the theme Radiant Faith, Joyful Future, we created space to pause, reconnect with God, reflect on our journeys and be reminded of the beautiful possibilities that lie ahead.</p>
+    <h2 className="sec">A reminder to stir up the gift!</h2>
+    <p>One of the standout moments was the powerful teaching on returning to our God-given calling and stirring up the gifts within us. Sometimes life happens. Disappointments, difficult seasons and unexpected challenges can cause us to put our gifts aside or lose sight of what God has called us to do.</p>
+    <p>But we were reminded that our gifts have not expired, our purpose has not disappeared, and it is never too late to get back to doing what God has placed in our hearts. What a timely reminder to rise, rekindle our passion and walk boldly in our calling!</p>
+    <h2 className="sec">More than a gathering… a sisterhood!</h2>
+    <p>From meaningful conversations around the tables to the warm hospitality and behind-the-scenes service, the spirit of sisterhood was everywhere. There was laughter, connection, encouragement and the joy of simply being together. Because at She Sparkles, we believe that growth happens not only through what we hear, but also through the relationships we build and the encouragement we give one another.</p>
+    <${Bot} n="garland-pine" wide=${true} />
+  </div>`;
+}
+
+function P8(){
+  return html`<div className="sheet">
+    <${RunHead}/>
+    <h1 className="pt">The Season Becoming</h1>
+    <${Photo} n="harvest" alt="The Harvest of Our Becoming" cap="Embracing all God is shaping us to become" />
+    <p>Every season leaves something behind. Some seasons bring breakthroughs and new beginnings; others stretch our faith, test our resilience and teach us lessons we never anticipated. Yet, through it all, God is continually at work, shaping, refining and drawing us closer to who He has called us to be.</p>
+    <p>As we gathered for The Harvest of Our Becoming, we were invited to look beyond the events of the year and reflect more deeply on our journey of faith; not just what we have gathered along the way, but who we are becoming through every season.</p>
+    <p>Through the teaching, we were challenged to look beyond the outward expressions of our faith and return to the foundations of who we are in Christ. We were reminded that we sparkle according to the Word of God! Our identity, worth and purpose are not defined by our circumstances or the opinions of others, but by what God says about us.</p>
+    <p>For our harvest to truly become, we must understand and embrace the principles of living justly and loving God. We must know who we are — a people of royalty, redeemed by Christ, made new through Him and called to live under His Lordship. We are not defined by our former lives; in Christ, we are a new creation. Our lives must reflect this truth.</p>
+    <p>And as we prepare to turn the page into 2027, perhaps one of the strongest reminders from the gathering was this: We cannot afford to carry the baggage of 2026 into 2027!</p>
+    <p>We cannot keep carrying the guilt, condemnation, disappointments, regrets and limitations of seasons God has already brought us through. Christ has redeemed us and purchased our freedom. We must learn to walk in that freedom rather than remain imprisoned by the weight of yesterday.</p>
+    <p>As Romans 8:1 reminds us, there is now no condemnation for those who are in Christ Jesus.</p>
+    <p>Our invitation is to move forward — not bound by what was, but strengthened by what Christ has done. To remain rooted, stay faithful and keep growing into all that God has called us to be.</p>
+    <p>As we look towards a new year, may our lives tell the story of a people who did not abandon the course, who remained rooted through every season and who allowed God to bring forth a harvest beyond what they could see.</p>
+    <p className="ital plum">The harvest is not only about what we gather; it is also about who we become along the way. Here’s to becoming, flourishing and bearing fruit in every season.</p>
+  </div>`;
+}
+
+function P9(){
+  return html`<div className="sheet">
+    <div className="runhead"><b>She Sparkles &nbsp;·&nbsp; Encourage · Equip · Empower</b><i>December, 2026</i></div>
+    <h1 className="pt caps">Pray Without Ceasing</h1>
+    <div className="rule-dia"><s></s></div>
+    <p className="deck-sub" style=${{marginTop:'0'}}>The Secret Place Where Power Is Born</p>
+    <p className="scripture">“And you will seek Me and find Me, when you search for Me with all your heart.”</p>
+    <p className="scripture-ref">— Jeremiah 29:13</p>
+    <${Photo} n="praying" alt="A woman in prayer" />
+    <p>Throughout Scripture, God extends an invitation for us to remain steadfast and consistent in prayer. It is not an invitation reserved for difficult seasons, but a call to make prayer a lifestyle. As we prepare to enter 2027, this is the attitude and hunger we must carry with us: a renewed commitment to prayer.</p>
+    <p>Prayer is where we surrender our plans, seek direction, receive strength and exercise our spiritual authority. It is where we bring our families, businesses, careers, dreams and assignments before God, trusting Him to lead the way.</p>
+    <div className="pullbox">What would change if you made prayer your first response rather than your last resort?</div>
+    <p>Like Jabez, we can boldly ask God to bless us, enlarge our territories, keep His hand upon us and protect us from evil (1 Chronicles 4:10). Our prayer should be that He establishes the work of our hands, takes over our businesses and shows us which way to go.</p>
+    <p>As we step into a new year with dreams and expectations, we must remember that God is able to do exceedingly abundantly above all that we ask or think, according to His power at work within us (Ephesians 3:20).</p>
+    <p><strong className="plum">As God’s children, may we enter 2027 with a deeper hunger for God’s presence, a stronger commitment to prayer and the confidence to trust Him for greater things.</strong> May prayer go before us, sustain us through every season and remain at the centre of all that we do.</p>
+    <p className="ital plum">Let us not simply plan for 2027; let us pray our way through it!</p>
+  </div>`;
+}
+
+function P10(){
+  return html`<div className="sheet">
+    <${RunHead}/>
+    <h1 className="pt caps">Prayer Corner</h1>
+    <p className="scripture">“And my God will supply every need of yours according to His riches in glory in Christ Jesus.”</p>
+    <p className="scripture-ref">— Philippians 4:19</p>
+    <div className="gal">
+      <img src=${IMG("pc1")} alt="A woman leading prayer" loading="lazy" decoding="async" />
+      <img src=${IMG("pc2")} alt="Women praying together" loading="lazy" decoding="async" />
+      <img src=${IMG("pc3")} alt="Women embracing in prayer" loading="lazy" decoding="async" />
+      <img src=${IMG("pc4")} alt="A woman worshipping" loading="lazy" decoding="async" />
+    </div>
+    <h2 className="sec" style=${{marginTop:'1.6rem'}}>We Pray for:</h2>
+    <ul className="praylist">
+      <li>Hearts of gratitude for God’s faithfulness</li>
+      <li>Women walking in God-given authority</li>
+      <li>Young women discovering their identity</li>
+      <li>Women stepping into purpose</li>
+      <li>Healing and restoration</li>
+      <li>Courage to begin again</li>
+      <li>Women navigating transitions</li>
+      <li>Purity and righteousness</li>
+      <li>Families — unity, peace, restoration and God’s presence in every home</li>
+    </ul>
+  </div>`;
+}
+
+var PROMPTS = [
+  ["enc","What made you feel encouraged?"],
+  ["learn","What did you learn about yourself?"],
+  ["celeb","What would you like to celebrate?"]
+];
+
+function Reflect(){
+  var init = {};
+  PROMPTS.forEach(function(p){ init[p[0]] = ""; });
+  var s = useState(init), vals = s[0], setVals = s[1];
+
+  useEffect(function(){
+    try{
+      var raw = localStorage.getItem("ss-reflect-dec2026");
+      if(raw) setVals(function(v){ return Object.assign({}, v, JSON.parse(raw)); });
+    }catch(e){}
+  },[]);
+
+  var onChange = useCallback(function(key, val){
+    setVals(function(prev){
+      var next = Object.assign({}, prev); next[key] = val;
+      try{ localStorage.setItem("ss-reflect-dec2026", JSON.stringify(next)); }catch(e){}
+      return next;
+    });
+  },[]);
+
+  return html`<div>
+    ${PROMPTS.map(function(p){
+      return html`<div className="reflect" key=${p[0]}>
+        <h3><label for=${"rf-"+p[0]}>${p[1]}</label></h3>
+        <textarea id=${"rf-"+p[0]} rows="3" value=${vals[p[0]]}
+          onInput=${function(e){ onChange(p[0], e.target.value); }}></textarea>
+      </div>`;
+    })}
+    <p className="saved">Kept on this device only</p>
+  </div>`;
+}
+
+function P11(){
+  return html`<div className="sheet">
+    <${RunHead}/>
+    <h1 className="pt">Small Wins, Big Meaning</h1>
+    <p className="lede">Take a moment to pause and reflect on the moments that made this year special.</p>
+    <${Photo} n="mic" alt="A woman speaking at the conference" />
+    <${Reflect}/>
+    <p className="ital plum" style=${{textAlign:'center', marginTop:'2rem'}}>“A brighter tomorrow often grows from today’s small wins.”</p>
+    <${CircleFoot}/>
+  </div>`;
+}
+
+var WA_ICON = "M19.11 17.2c-.28-.14-1.65-.81-1.9-.9-.26-.1-.44-.14-.63.14-.18.28-.72.9-.88 1.09-.16.18-.33.2-.6.07-.28-.14-1.18-.44-2.25-1.39-.83-.74-1.39-1.65-1.55-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.33.42-.5.14-.17.19-.29.28-.48.1-.19.05-.36-.02-.5-.07-.14-.63-1.51-.86-2.07-.22-.54-.45-.47-.62-.48h-.53c-.18 0-.48.07-.73.35-.25.28-.96.94-.96 2.29 0 1.35.98 2.65 1.12 2.84.14.18 1.94 2.96 4.7 4.15.66.28 1.17.45 1.57.58.66.21 1.26.18 1.73.11.53-.08 1.65-.67 1.88-1.32.23-.65.23-1.21.16-1.33-.07-.12-.25-.19-.53-.33zM15.05 25h-.01a10.9 10.9 0 0 1-5.55-1.52l-.4-.24-4.13 1.08 1.1-4.02-.26-.41a10.86 10.86 0 0 1-1.66-5.8c0-6 4.9-10.89 10.92-10.89a10.85 10.85 0 0 1 7.71 3.2 10.78 10.78 0 0 1 3.2 7.7c0 6-4.9 10.9-10.92 10.9zm9.28-20.17A13.21 13.21 0 0 0 15.05 1C7.72 1 1.76 6.95 1.76 14.26c0 2.34.61 4.62 1.78 6.63L1.65 28l7.27-1.9a13.3 13.3 0 0 0 6.13 1.56h.01c7.32 0 13.29-5.95 13.29-13.26 0-3.54-1.38-6.87-3.89-9.38z";
+
+function P12(){
+  var phone = "+27 62 031 8792";
+  return html`<div className="sheet contact">
+    <img className="botanical wide" src=${IMG("swag")} alt="" aria-hidden="true" loading="lazy" decoding="async" style=${{marginTop:'0'}} />
+    <img className="logo" src=${IMG("logo")} alt="She Sparkles" loading="lazy" decoding="async" />
+    <h1>Get in Touch</h1>
+    <div className="cblock">
+      <div className="clabel">Website</div>
+      <a className="cvalue" href="https://www.shesparkles.org" target="_blank" rel="noopener">www.shesparkles.org</a>
+    </div>
+    <div className="cblock">
+      <div className="clabel">Telephone</div>
+      <div className="cvalue" id="ss-phone">${phone}</div>
+      <div><a className="wa" href="https://wa.me/27620318792" target="_blank" rel="noopener">
+        <svg viewBox="0 0 29 29" aria-hidden="true"><path d=${WA_ICON}></path></svg>
+        Let’s chat</a></div>
+    </div>
+    <div className="cblock">
+      <div className="clabel">Instagram</div>
+      <a className="cvalue" href="https://www.instagram.com/heyshesparkles" target="_blank" rel="noopener">@heyshesparkles</a>
+    </div>
+    <div className="stay">Stay Connected</div>
+  </div>`;
+}
+
+var PAGES = [
+  { t:"The Harvest of Our Becoming", short:"Cover", C:P1, cls:"cover",
+    imgs:["logo","wreath"] },
+  { t:"Loved Beyond Measure", short:"Loved Beyond Measure", C:P2, cls:"",
+    imgs:["tanya","holly-sprig"] },
+  { t:"A Year of Lessons, Faith and Resilience", short:"A Year of Lessons", C:P3, cls:"",
+    imgs:["maureen","sikhululiwe","towera","berry-branch"] },
+  { t:"Love Came Down", short:"Love Came Down", C:P4, cls:"",
+    imgs:["bible-candles","garland-pine"] },
+  { t:"Meet the Voices of She Sparkles", short:"Meet the Voices", C:P5, cls:"",
+    imgs:["chikondi","mphatso","garland-holly"] },
+  { t:"The Voices continue…", short:"The Voices continue", C:P6, cls:"",
+    imgs:["getrude","yankho","sprig-pine"] },
+  { t:"A Moment Worth Remembering…", short:"A Moment Worth Remembering", C:P7, cls:"",
+    imgs:["conf1","conf2","conf3","garland-pine"] },
+  { t:"The Season Becoming", short:"The Season Becoming", C:P8, cls:"",
+    imgs:["harvest"] },
+  { t:"Pray Without Ceasing", short:"Pray Without Ceasing", C:P9, cls:"warm",
+    imgs:["praying"] },
+  { t:"Prayer Corner", short:"Prayer Corner", C:P10, cls:"",
+    imgs:["pc1","pc2","pc3","pc4"] },
+  { t:"Small Wins, Big Meaning", short:"Small Wins, Big Meaning", C:P11, cls:"",
+    imgs:["mic"] },
+  { t:"Get in Touch", short:"Get in Touch", C:P12, cls:"",
+    imgs:["swag","logo"] }
+];
+
+/* warm the cache for neighbouring pages so a swipe never lands on a blank frame */
+var warmed = {};
+function warm(i){
+  if(i < 0 || i >= PAGES.length || warmed[i]) return;
+  warmed[i] = 1;
+  PAGES[i].imgs.forEach(function(n){ var im = new Image(); im.decoding = "async"; im.src = IMG(n); });
+}
+
+function Scan(p){
+  var z = useState(false), zoom = z[0], setZoom = z[1];
+  var body = useRef(null);
+
+  // keep the spot you were looking at roughly centred when zooming in
+  var toggle = useCallback(function(){
+    setZoom(function(was){
+      var el = body.current;
+      if(el && !was){
+        requestAnimationFrame(function(){
+          el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
+        });
+      }
+      return !was;
+    });
+  },[]);
+
+  return html`<div className="ovl" role="dialog" aria-modal="true" aria-label="Original page">
+    <div className="ovl-bar">
+      <h2>Original page ${p.i + 1} — ${PAGES[p.i].short}</h2>
+      <button className="ovl-x" type="button" onClick=${toggle}
+        aria-pressed=${zoom ? "true" : "false"}>${zoom ? "Fit" : "Zoom in"}</button>
+      <button className="ovl-x" type="button" onClick=${p.close} autoFocus>Close</button>
+    </div>
+    <div className=${"ovl-body" + (zoom ? " zoomed" : "")} ref=${body}
+      onClick=${toggle} role="button" tabIndex="0" aria-label="Toggle zoom">
+      <img src=${PAGEIMG(p.i)} alt=${"Scan of printed page " + (p.i + 1)} decoding="async" />
+    </div>
+    <div className="ovl-hint">${zoom ? "Drag to move around · tap to fit" : "Tap the page to zoom in"}</div>
+  </div>`;
+}
+
+function Toc(p){
+  return html`<div className="ovl" role="dialog" aria-modal="true" aria-label="Contents">
+    <div className="ovl-bar">
+      <h2>Contents</h2>
+      <button className="ovl-x" type="button" onClick=${p.close} autoFocus>Close</button>
+    </div>
+    <div className="toc">
+      <ol>${PAGES.map(function(pg, i){
+        return html`<li key=${i}><button type="button" aria-current=${i === p.i ? "true" : "false"}
+          onClick=${function(){ p.go(i); }}><b>${pg.t}</b></button></li>`;
+      })}</ol>
+    </div>
+  </div>`;
+}
+
+function App(){
+  var a = useState(0), idx = a[0], setIdx = a[1];
+  var b = useState(false), scan = b[0], setScan = b[1];
+  var c = useState(false), toc = c[0], setToc = c[1];
+  var deck = useRef(null);
+  var ticking = useRef(false);
+
+  var smooth = useMemo(function(){
+    try{ return !window.matchMedia("(prefers-reduced-motion: reduce)").matches; }
+    catch(e){ return true; }
+  },[]);
+
+  var go = useCallback(function(i){
+    var el = deck.current; if(!el) return;
+    i = Math.max(0, Math.min(PAGES.length - 1, i));
+    el.scrollTo({ left: i * el.clientWidth, behavior: smooth ? "smooth" : "auto" });
+    setIdx(i); setToc(false);
+  },[smooth]);
+
+  var onScroll = useCallback(function(){
+    if(ticking.current) return;
+    ticking.current = true;
+    requestAnimationFrame(function(){
+      ticking.current = false;
+      var el = deck.current; if(!el || !el.clientWidth) return;
+      var i = Math.round(el.scrollLeft / el.clientWidth);
+      setIdx(function(prev){ return i !== prev ? i : prev; });
+    });
+  },[]);
+
+  useEffect(function(){ warm(idx); warm(idx + 1); warm(idx - 1); }, [idx]);
+
+  useEffect(function(){
+    function onKey(e){
+      if(e.key === "Escape"){ setScan(false); setToc(false); return; }
+      if(scan || toc) return;
+      var t = e.target;
+      if(t && (t.tagName === "TEXTAREA" || t.tagName === "INPUT")) return;
+      if(e.key === "ArrowRight"){ e.preventDefault(); go(idx + 1); }
+      else if(e.key === "ArrowLeft"){ e.preventDefault(); go(idx - 1); }
+    }
+    window.addEventListener("keydown", onKey);
+    return function(){ window.removeEventListener("keydown", onKey); };
+  },[idx, go, scan, toc]);
+
+  // keep the current page in view if the window is resized
+  useEffect(function(){
+    function onResize(){
+      var el = deck.current; if(!el) return;
+      el.scrollTo({ left: idx * el.clientWidth, behavior: "auto" });
+    }
+    window.addEventListener("resize", onResize);
+    return function(){ window.removeEventListener("resize", onResize); };
+  },[idx]);
+
+  var pct = ((idx + 1) / PAGES.length) * 100;
+
+  return html`<div className="app">
+    <header className="topbar">
+      <div className="brand">She Sparkles <span>·</span> December 2026</div>
+      <div className="spacer"></div>
+      <div className="counter">${idx + 1} / ${PAGES.length}</div>
+      <div className="progress" style=${{ width: pct + "%" }}></div>
+    </header>
+
+    <div className="deck" ref=${deck} onScroll=${onScroll} tabIndex="-1">
+      ${PAGES.map(function(pg, i){
+        var C = pg.C;
+        return html`<section className=${"slide " + pg.cls} key=${i}
+          aria-label=${"Page " + (i + 1) + ": " + pg.t}><${C}/></section>`;
+      })}
+    </div>
+
+    <nav className="bottombar">
+      <button className="nav" type="button" aria-label="Previous page"
+        disabled=${idx === 0} onClick=${function(){ go(idx - 1); }}>‹</button>
+      <button className="chip" type="button" onClick=${function(){ setToc(true); }}>Contents</button>
+      <div className="pagelabel">${PAGES[idx].short}</div>
+      <button className="chip" type="button" onClick=${function(){ setScan(true); }}>Original</button>
+      <button className="nav" type="button" aria-label="Next page"
+        disabled=${idx === PAGES.length - 1} onClick=${function(){ go(idx + 1); }}>›</button>
+    </nav>
+
+    ${scan ? html`<${Scan} i=${idx} close=${function(){ setScan(false); }}/>` : null}
+    ${toc ? html`<${Toc} i=${idx} go=${go} close=${function(){ setToc(false); }}/>` : null}
+  </div>`;
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(h(App));
+})();
+</script>
+
+</body>
+</html>

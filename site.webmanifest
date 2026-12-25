@@ -1,0 +1,15 @@
+{
+  "name": "She Sparkles Community Newsletter",
+  "short_name": "She Sparkles",
+  "description": "The December 2026 She Sparkles Community newsletter — The Harvest of Our Becoming.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F3EA",
+  "theme_color": "#641F32",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
